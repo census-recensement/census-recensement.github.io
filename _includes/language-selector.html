@@ -1,19 +1,26 @@
+{%- comment -%}
+  Language selector (Canada.ca convention): a single link to this page in the
+  other official language, labelled in that language.
 
-
-<div class="lang">
-
-{% assign posts=site.posts | where:"ref", page.ref | sort: 'lang'  %}
-{% for post in posts %}
-
-    <a href="{{ post.url }}" class="{{ post.lang }}"> &nbsp; {{ post.lang }} &nbsp; </a>
-
-{% endfor %}
-
-{% assign pages=site.pages | where:"ref", page.ref | sort: 'lang' %}
-{% for page in pages %}
-
-    <a href="{{ page.url }}" class="{{ page.lang }}"> &nbsp; {{ page.lang }} &nbsp;</a>
-
-{% endfor %}
-
-</div>
+  Pages are paired by front matter: both versions share the same `ref`, and
+  each has `lang: en` or `lang: fr`. If a page has no translation yet, the
+  link goes to the other language's home page instead.
+  Labels live in _data/languages.yml.
+{%- endcomment -%}
+{%- assign current_lang = page.lang | default: site.lang -%}
+{%- for l in site.languages -%}
+  {%- if l != current_lang -%}{%- assign other_lang = l -%}{%- endif -%}
+{%- endfor -%}
+{%- assign other_url = "/" | append: other_lang | append: "/" -%}
+{%- if page.ref -%}
+  {%- assign translation = site.pages | concat: site.documents | where: "ref", page.ref | where: "lang", other_lang | first -%}
+  {%- if translation -%}{%- assign other_url = translation.url -%}{%- endif -%}
+{%- endif -%}
+{%- assign current_strings = site.data.languages[current_lang] -%}
+{%- assign other_strings = site.data.languages[other_lang] -%}
+<nav class="lang" aria-label="{{ current_strings.selector_label }}">
+  <a href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">
+    <span class="lang-full">{{ other_strings.label }}</span>
+    <abbr class="lang-abbr" title="{{ other_strings.label }}">{{ other_lang | upcase }}</abbr>
+  </a>
+</nav>

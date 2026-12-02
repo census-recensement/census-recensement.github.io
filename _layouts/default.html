@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang | default: site.lang }}">
 
 {% include head.html %}
 
@@ -12,6 +12,8 @@
     </div>
     <div class="col s12 m9">
       <div class="post-listing">
+
+        {% include language-selector.html %}
 
         {{ content }}
         {% include social-links.html %}

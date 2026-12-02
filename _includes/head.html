@@ -39,6 +39,28 @@
   {% else %}
     <meta property="og:image" content="">
   {% endif %}
+
+  <!-- Language versions of this page (pairs are matched by `ref`; the splash page points at both home pages) -->
+  {%- assign current_lang = page.lang | default: site.lang -%}
+  {%- assign alternates = "" | split: "" -%}
+  {%- if page.layout == "splash" -%}
+    {%- assign alternates = site.pages | where: "ref", "index" | where_exp: "p", "p.lang" -%}
+  {%- elsif page.ref -%}
+    {%- assign alternates = site.pages | concat: site.documents | where: "ref", page.ref | where_exp: "p", "p.lang" -%}
+  {%- endif %}
+  <meta property="og:locale" content="{{ site.data.languages[current_lang].locale }}">
+  {%- if alternates.size > 1 %}
+  {%- for alt in alternates %}
+  <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.url | absolute_url }}">
+  {%- if alt.lang != current_lang %}
+  <meta property="og:locale:alternate" content="{{ site.data.languages[alt.lang].locale }}">
+  {%- endif %}
+  {%- endfor %}
+  {%- if page.layout == "splash" or page.ref == "index" %}
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+  {%- endif %}
+  {%- endif %}
+
   <title>{{ title }}</title>
 
   <!-- CSS files -->

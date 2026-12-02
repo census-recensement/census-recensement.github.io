@@ -1,4 +1,9 @@
+# Strings used by the language selector and <head> metadata.
 en:
   label: English
+  locale: en_CA
+  selector_label: Language selection
 fr:
   label: Français
+  locale: fr_CA
+  selector_label: Sélection de la langue
