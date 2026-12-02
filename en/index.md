@@ -4,6 +4,18 @@ title: The Canadian Census Data Discovery Partnership
 lang: en
 ref: index
 ---
+<section class="callout" markdown="1">
+
+## Census Discovery Portal
+
+The Census Discovery Portal is now available. Search a database describing 23,351 census items from 162 censuses, from the 1665-1666 census of New France to the 2021 Census of Canada. It includes 18,341 aggregate data tables and hundreds of reference documents, maps and geospatial data products held by institutions across the country.
+
+[Search the portal](https://www.census-recensement.ca/discovery-portal/){: .btn}
+
+</section>
+
+## About the project
+
 Censuses, or population counts, have been conducted in the territory now known as Canada since 1665-66 in New France (Statistics Canada, 2015). Canada’s census is our most valuable primary economic, social, and cultural data set, and is an essential research tool for the formation of new knowledge and understanding about the populations that lived here in the past and present.
 
 The Canadian Census Data Discovery Project is a two-year project to improve access to and research conditions for existing qualitative, quantitative and spatial data sources from the population censuses of Canada. Key deliverables are the design and delivery of a proof-of- concept bilingual discovery portal, and future-looking recommendations upon which this project can be further built.
