@@ -19,8 +19,5 @@
 {%- assign current_strings = site.data.languages[current_lang] -%}
 {%- assign other_strings = site.data.languages[other_lang] -%}
 <nav class="lang" aria-label="{{ current_strings.selector_label }}">
-  <a href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">
-    <span class="lang-full">{{ other_strings.label }}</span>
-    <abbr class="lang-abbr" title="{{ other_strings.label }}">{{ other_lang | upcase }}</abbr>
-  </a>
+  <a href="{{ other_url | relative_url }}" lang="{{ other_lang }}" hreflang="{{ other_lang }}">{{ other_strings.label }}</a>
 </nav>
