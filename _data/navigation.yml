@@ -11,17 +11,13 @@ languages:
     - title: "About"
       url: /en/about/
     - title: "Committees"
-      url: /en/committees
+      url: /en/committees/
     - title: "Contact"
       url: /en/contact/
     - title: "News"
       url: /en/news/
     - title: "Research"
       url: /en/research/
-    - title: ""
-      url:
-  #  - title: "fr"
-  #    url: /fr/
 - language: "fr"
   name: "Partenariat de découverte des données du recensement du Canada"
   home: "accueil"
@@ -32,12 +28,10 @@ languages:
     - title: "À propos"
       url: /fr/a-propos/
     - title: "Comités"
-      url: /fr/comites
+      url: /fr/comites/
     - title: "Contact"
       url: /fr/contact/
     - title: "L'actualité"
       url: /fr/l-actualite/
     - title: "Recherche"
-      url: /fr/recherche
-    - title: ""
-      url:
+      url: /fr/recherche/
