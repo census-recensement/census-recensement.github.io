@@ -5,8 +5,7 @@ languages:
   name: "Canadian Census Data Discovery Partnership"
   home: "home"
   url: /en
-  #subscribe: "Subscribe:"
-  share: "Share:"
+  subscribe: "Subscribe:"
   list: "Join our listserv to receive project news and announcements"
   links:
     - title: "About"
@@ -27,8 +26,7 @@ languages:
   name: "Partenariat de découverte des données du recensement du Canada"
   home: "accueil"
   url: /fr
-  #subscribe: "S'inscrire à :"
-  share: "Partager :"
+  subscribe: "S'inscrire à :"
   list: "Rejoignez notre liste de diffusion pour recevoir les nouvelles et les annonces du projet"
   links:
     - title: "À propos"
