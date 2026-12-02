@@ -18,6 +18,8 @@ languages:
       url: /en/news/
     - title: "Research"
       url: /en/research/
+    - title: "Portal Search"
+      url: https://www.census-recensement.ca/discovery-portal/
 - language: "fr"
   name: "Partenariat de découverte des données du recensement du Canada"
   home: "accueil"
@@ -35,3 +37,5 @@ languages:
       url: /fr/l-actualite/
     - title: "Recherche"
       url: /fr/recherche/
+    - title: "Consulter le portail"
+      url: https://www.census-recensement.ca/discovery-portal/
