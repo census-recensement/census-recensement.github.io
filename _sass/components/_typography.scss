@@ -97,6 +97,13 @@ p {
   line-height: 1.6em;
 }
 
+// Inline SVG icons from _includes/icons/ (sized to the surrounding text)
+.icon {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.2em;
+}
+
 // Language selector
 .lang {
   text-align: right;

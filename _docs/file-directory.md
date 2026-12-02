@@ -1,7 +1,6 @@
 .
 ├── CNAME
 ├── css
-│   ├── all.css
 │   └── main.css
 ├── documents
 │   └── index.html
@@ -93,42 +92,26 @@
 │   └── recherche
 │       └── index.html
 ├── img
-│   ├── census-inventory.png
+│   ├── census-inventory.webp
 │   ├── Guide for Census Inventory Volunteers - Revised 2020-06.pdf
-│   ├── image1.png
-│   ├── image10.png
-│   ├── image11.png
-│   ├── image12.png
-│   ├── image2.png
-│   ├── image3.png
-│   ├── image4.png
-│   ├── image5.png
-│   ├── image6.png
-│   ├── image7.png
-│   ├── image8.png
-│   ├── image9.png
-│   ├── inventaire-recensements.png
+│   ├── image1.webp
+│   ├── image10.webp
+│   ├── image11.webp
+│   ├── image12.webp
+│   ├── image2.webp
+│   ├── image3.webp
+│   ├── image4.webp
+│   ├── image5.webp
+│   ├── image6.webp
+│   ├── image7.webp
+│   ├── image8.webp
+│   ├── image9.webp
+│   ├── inventaire-recensements.webp
 │   └── Procédures d’inventaire des contenus historiques du recensement au Canada - Révisé 2020-06-.pdf
 ├── index.html
 ├── README.md
 ├── sitemap.xml
-├── tags
-│   └── index.html
-└── webfonts
-    ├── fa-brands-400.eot
-    ├── fa-brands-400.svg
-    ├── fa-brands-400.ttf
-    ├── fa-brands-400.woff
-    ├── fa-brands-400.woff2
-    ├── fa-regular-400.eot
-    ├── fa-regular-400.svg
-    ├── fa-regular-400.ttf
-    ├── fa-regular-400.woff
-    ├── fa-regular-400.woff2
-    ├── fa-solid-900.eot
-    ├── fa-solid-900.svg
-    ├── fa-solid-900.ttf
-    ├── fa-solid-900.woff
-    └── fa-solid-900.woff2
+└── tags
+    └── index.html
 
-38 directories, 94 files
+37 directories, 78 files
