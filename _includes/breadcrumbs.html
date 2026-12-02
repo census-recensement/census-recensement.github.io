@@ -1,20 +1,32 @@
-<!-- https://raw.githubusercontent.com/jhvanderschee/jekyllcodex/gh-pages/_includes/breadcrumbs.html  -->
+{%- comment -%}
+  Breadcrumbs built from the page URL, e.g. /fr/a-propos/vision/ gives
+  accueil / À propos / Vision et énoncé de travail
 
-<div id="breadcrumbs">
-{% assign crumbs = page.url | remove:'/index.html' | split: '/' %}
-
-{% for item in site.data.navigation.languages %}
-  {% if item.language == page.lang %}
-<a href="{{ site.url }}/{{ page.lang}}">{{ item.home }}</a>
-{% endif %}
-{% endfor %}
-
-{% for crumb in crumbs offset: 2 %}
-  {% if forloop.last %}
-    / {{ post.name | remove:'.md' | replace:'-',' ' | replace: 'l ', "l'" | replace: 'actualite', "actualité" | replace: "a propos", "à propos"}}
-  {% else %}
-    / <a href="{% assign crumb_limit = forloop.index | plus: 2 %}{% for crumb in crumbs limit: crumb_limit %}{{ crumb | append: '/' | replace:'without-plugin/','without-plugins/' }}{% endfor %}">{{ crumb | replace:'-',' ' | | replace: 'l ', "l'" | remove:'.html' | replace: 'actualite', "actualité" | replace: "a propos", "à propos"  }}</a>
-  {% endif %}
-{% endfor %}
-
-</div>
+  Each parent level is labelled with its menu title from _data/navigation.yml,
+  or else the title of the page at that address. The last crumb is the
+  current page's title.
+{%- endcomment -%}
+{%- assign current_lang = page.lang | default: site.lang -%}
+{%- assign menu = site.data.navigation.languages | where: "language", current_lang | first -%}
+{%- assign crumbs = page.url | remove: '/index.html' | split: '/' -%}
+{%- assign path = "/" | append: current_lang | append: "/" -%}
+<nav id="breadcrumbs" aria-label="{{ site.data.languages[current_lang].breadcrumb_label }}">
+  <a href="{{ path | relative_url }}">{{ menu.home }}</a>
+  {%- for crumb in crumbs offset: 2 -%}
+    {%- assign path = path | append: crumb | append: "/" -%}
+    {%- if forloop.last %}
+  / <span aria-current="page">{{ page.title }}</span>
+    {%- else -%}
+      {%- assign label = nil -%}
+      {%- for link in menu.links -%}
+        {%- assign link_path = link.url | append: "/" | replace: "//", "/" -%}
+        {%- if link_path == path -%}{%- assign label = link.title -%}{%- endif -%}
+      {%- endfor -%}
+      {%- unless label -%}
+        {%- assign parent = site.pages | where: "url", path | first -%}
+        {%- assign label = parent.title | default: crumb -%}
+      {%- endunless %}
+  / <a href="{{ path | relative_url }}">{{ label }}</a>
+    {%- endif -%}
+  {%- endfor %}
+</nav>

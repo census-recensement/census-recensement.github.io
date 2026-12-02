@@ -3,7 +3,9 @@ en:
   label: English
   locale: en_CA
   selector_label: Language selection
+  breadcrumb_label: Breadcrumb
 fr:
   label: Français
   locale: fr_CA
   selector_label: Sélection de la langue
+  breadcrumb_label: Fil d'Ariane
