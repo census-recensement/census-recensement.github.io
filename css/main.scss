@@ -26,10 +26,4 @@
 @import "pages/archive";
 @import "pages/post";
 
-// Font Awesome
-@import "scss/fontawesome.scss";
-@import "scss/solid.scss";
-@import "scss/_screen-reader.scss";
-@import "scss/_icons.scss";
-@import "scss/brands.scss";
-@import "scss/regular.scss";
+// Font Awesome icons come from css/all.css (loaded in _includes/head.html)

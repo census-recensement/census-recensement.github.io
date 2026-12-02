@@ -2,7 +2,6 @@
 ├── CNAME
 ├── css
 │   ├── all.css
-│   ├── font-awesome.min.css
 │   └── main.css
 ├── documents
 │   └── index.html
@@ -111,16 +110,7 @@
 │   ├── inventaire-recensements.png
 │   └── Procédures d’inventaire des contenus historiques du recensement au Canada - Révisé 2020-06-.pdf
 ├── index.html
-├── js
-│   ├── jquery-3.2.1.min.js
-│   └── main.js
 ├── README.md
-├── scss
-│   ├── brands.scss
-│   ├── fontawesome.scss
-│   ├── regular.scss
-│   ├── solid.scss
-│   └── v4-shims.scss
 ├── sitemap.xml
 ├── tags
 │   └── index.html
@@ -141,4 +131,4 @@
     ├── fa-solid-900.woff
     └── fa-solid-900.woff2
 
-40 directories, 102 files
+38 directories, 94 files
