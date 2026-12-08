@@ -6,17 +6,11 @@ ref: contacts
 ---
 Questions ? Envoyez-nous un courriel : [census@scholarsportal.info](mailto:{{ site.social.email }})
 
-### Chercheuse principale :
+### Dirigeants du projet :
 
 **Leanne Trimble**  
 *University of Toronto*   
 *Bibliothécaire en données et statistiques*
-
-### Dirigeants du projet :
-
-**Susan Mowers**  
-*Université d’Ottawa*   
-*Bibliothécaire de recherche (Données)*
 
 **Alex Guindon**  
 *Université Concordia*    
@@ -46,19 +40,14 @@ Questions ? Envoyez-nous un courriel : [census@scholarsportal.info](mailto:{{ si
 *Western University*  
 *Professeur Adjoint en Science politique et Directeur fondateur du ‘Centre for Urban Policy and Local Governance’*
 
-**Jennifer Pagnotta**  
+**Lysanne Brazeau**  
 *Statistique Canada*  
-*Chef, Centre des normes en matière de statistiques et de données*
+*Coordonnatrice des services de la bibliothèque – Bureau de gestion de la protection de la vie privée et de coordination de l’information*
 
-**Julie Roy**  
+**Martin Lnathier**  
 *Bibliothèque et Archives Canada*  
-*Gestionnaire, Services de référence, Direction générale des services au public*
+*Gestionnaire, Soutien à la recherche, Direction générale des Accès et servicesc*
 
-### Coordinateur :
-
-**Julien Doris**  
-*Université d’Ottawa*  
-*Doctorant en Administration publique*
 
 ### Nos Partenaires :
 
