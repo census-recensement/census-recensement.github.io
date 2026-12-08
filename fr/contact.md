@@ -44,7 +44,7 @@ Questions ? Envoyez-nous un courriel : [census@scholarsportal.info](mailto:{{ si
 *Statistique Canada*  
 *Coordonnatrice des services de la bibliothèque – Bureau de gestion de la protection de la vie privée et de coordination de l’information*
 
-**Martin Lnathier**  
+**Martin Lanthier**  
 *Bibliothèque et Archives Canada*  
 *Gestionnaire, Soutien à la recherche, Direction générale des Accès et servicesc*
 
