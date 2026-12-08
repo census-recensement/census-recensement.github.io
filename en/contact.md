@@ -14,10 +14,6 @@ We welcome your questions, advice, and participation! Get in touch with us at [c
 *University of Toronto*   
 *Data and Statistics Librarian*
 
-**Susan Mowers**  
-*University of Ottawa*   
-*Research Librarian (Data)*
-
 **Alex Guindon**  
 *Concordia University*    
 *GIS and Data Services Librarian*
