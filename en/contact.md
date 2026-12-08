@@ -7,13 +7,12 @@ ref: contacts
 
 We welcome your questions, advice, and participation! Get in touch with us at [census@scholarsportal.info](mailto:{{ site.social.email }})
 
-## Principal Investigator:
+
+## Project Leaders:
 
 **Leanne Trimble**  
 *University of Toronto*   
 *Data and Statistics Librarian*
-
-## Project Leaders:
 
 **Susan Mowers**  
 *University of Ottawa*   
@@ -47,19 +46,14 @@ We welcome your questions, advice, and participation! Get in touch with us at [c
 *Western University*  
 *Assistant Professor of Political Science and Founding director of Centre for Urban Policy and Local Governance*
 
-**Jennifer Pagnotta**  
+**Lysanne Brazeau**  
 *Statistics Canada*  
-*Chief, Centre for Statistical and Data Standards*
+*Library Services Coordinator – Office of Privacy Management and Information Coordination*
 
-**Julie Roy**  
+**Martin Lanthier**  
 *Library and Archives Canada*  
-*Manager, Reference Services, Public Services Branch*
+*Manager, Research Support, Access Services Branch*
 
-## Coordinator:
-
-**Julien Doris**  
-*University of Ottawa*  
-*PhD candidate in Public Administration*
 
 ## Our Partners:
 
